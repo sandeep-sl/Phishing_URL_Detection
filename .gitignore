@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.db
+.venv/
+venv/
+.env
+data/phiusiil.zip
+data/PhiUSIIL_Phishing_URL_Dataset.csv
